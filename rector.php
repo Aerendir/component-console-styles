@@ -35,6 +35,6 @@ return RectorConfig::configure()
                    ->withSkip($toSkip)
                    ->withCache(
                        './var/cache/rector',
-                       Rector\Caching\ValueObject\Storage\FileCacheStorage::class
+                       Rector\Caching\ValueObject\Storage\FileCacheStorage::class,
                    )
                    ->withComposerBased(phpunit: true, symfony: true);
