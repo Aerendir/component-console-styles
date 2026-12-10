@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<files psalm-version="7.6.0@4303c7dbbc23efaac3d988707b4acf4d5508a9cc">
+<files psalm-version="7.21.0@1a665f0114bd40cf12ad57a1a82066549d92f1b6">
   <file src="src/Command/SerendipityHQStylesCommand.php">
     <DeprecatedClass>
       <code><![CDATA[new SerendipityHQStyle($input, $output)]]></code>
@@ -178,9 +178,5 @@
       <code><![CDATA[$type]]></code>
       <code><![CDATA[$type]]></code>
     </NoValue>
-    <ParamNameMismatch>
-      <code><![CDATA[$type]]></code>
-      <code><![CDATA[$type]]></code>
-    </ParamNameMismatch>
   </file>
 </files>
